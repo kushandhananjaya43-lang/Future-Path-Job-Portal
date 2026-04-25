@@ -1,0 +1,23 @@
+/* Standard Terms and Conditions Styles */
+main h2 {
+    color: #007acc;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+main h3 {
+    color: #005f99;
+    margin-top: 2rem;
+}
+
+main p,
+main ul {
+    margin-bottom: 1rem;
+}
+
+main sub {
+    display: block;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #777;
+}

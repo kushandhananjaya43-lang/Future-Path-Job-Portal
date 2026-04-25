@@ -1,0 +1,27 @@
+.jobs-list-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.my-job-card {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 1.5rem 2rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.job-card-info h3 {
+    margin: 0 0 0.4rem 0;
+    color: #333;
+    font-size: 1.25rem;
+}
+
+.job-card-info p {
+    margin: 2px 0;
+    font-size: 0.95rem;
+    color: #777;
+}

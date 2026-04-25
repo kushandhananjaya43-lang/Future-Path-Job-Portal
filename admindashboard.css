@@ -1,0 +1,45 @@
+.admin-circle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4rem;
+    justify-items: center;
+    padding-bottom: 5rem;
+}
+
+.stat-circle {
+    width: 280px;
+    height: 280px;
+    background-color: #f8f7ff;
+    border: 5px solid #9370DB;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(147, 112, 219, 0.1);
+}
+
+.stat-circle:hover {
+    cursor: pointer;
+    background-color: #9370DB;
+    color: white;
+    box-shadow: 0 10px 25px rgba(147, 112, 219, 0.3);
+}
+
+.stat-circle h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    width: 80%;
+    line-height: 1.3;
+}
+
+.stat-number {
+    font-size: 3.8rem;
+    font-weight: 800;
+    margin: 0.5rem 0 0 0;
+}
